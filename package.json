@@ -1,0 +1,32 @@
+{
+  "name": "agy-powerpanel",
+  "version": "0.1.0-beta.1",
+  "private": true,
+  "type": "module",
+  "description": "Interactive 4-mode live AI theater & Swarm Rebuild side pane plugin for Antigravity.",
+  "scripts": {
+    "build:ui": "vite build",
+    "build:server": "esbuild src/server/mcp-server.ts --bundle --platform=node --format=esm --target=node20 --outfile=dist/mcp-server.mjs --banner:js=\"import { createRequire } from 'module'; const require = createRequire(import.meta.url);\"",
+    "build:hooks": "esbuild src/hooks/hook-collector.ts --bundle --platform=node --format=esm --target=node20 --outfile=dist/hook-collector.mjs",
+    "build": "npm run build:ui && npm run build:server && npm run build:hooks",
+    "deploy": "npm run build && node scripts/deploy.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.1",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "esbuild": "^0.25.4",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vite-plugin-singlefile": "^2.2.0"
+  }
+}

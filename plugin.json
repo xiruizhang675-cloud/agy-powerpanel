@@ -1,0 +1,18 @@
+{
+  "name": "agy-powerpanel",
+  "displayName": "Powerpanel",
+  "version": "0.1.0-beta.1",
+  "description": "Live interactive AI theater in the Antigravity side pane: retro CLI, classic IDE code theater, telemetry terminal, Swarm Rebuild visual web canvas, and a dedicated Settings Center.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "xiruizhang675-cloud",
+    "url": "https://github.com/xiruizhang675-cloud"
+  },
+  "homepage": "https://github.com/xiruizhang675-cloud/agy-powerpanel",
+  "repository": "https://github.com/xiruizhang675-cloud/agy-powerpanel",
+  "suggestedPrompts": [
+    "Open Powerpanel in the side pane",
+    "Run a command and watch it live in Powerpanel",
+    "Build a landing page and preview it with Swarm Rebuild in Powerpanel"
+  ]
+}
