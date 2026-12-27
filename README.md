@@ -11,13 +11,7 @@
 [![Antigravity](https://img.shields.io/badge/Antigravity-MCP%20App%20%2B%20Hooks-34d399.svg)](#核心特性)
 [![License: MIT](https://img.shields.io/badge/License-MIT-a78bfa.svg)](./LICENSE)
 
-[下载体验版](https://github.com/xiruizhang675-cloud/agy-powerpanel/releases) · [核心特性](#核心特性) · [快速安装](#快速安装) · [使用说明](#使用说明)
-
-<br />
-
-<img src="./docs/assets/preview.png" width="900" alt="Agy Powerpanel 界面预览" />
-
-<sub>左：右侧分屏 Swarm Rebuild 实况剧场（支持元素点选一键回传 AI） · 右：左侧常驻栏独立设置中心（昼夜模式 × 5 套配色实时同步）</sub>
+[下载体验版](https://github.com/xiruizhang675-cloud/agy-powerpanel/releases) · [界面预览](#界面预览) · [核心特性](#核心特性) · [快速安装](#快速安装) · [使用说明](#使用说明)
 
 </div>
 
@@ -25,7 +19,38 @@
 
 **Agy Powerpanel** 通过 Antigravity 原生 **Lifecycle Hooks + MCP App** 零侵入捕获 AI 的每一步工作状态，把原本黑盒等待的右侧栏变成随任务自动切换的**动态实况舞台**——不额外消耗对话 Token，且支持点击报错行、代码行或网页元素直接挂载上下文纠偏。
 
-> ⚠️ 当前为 `v0.1.0-beta.1` **Pre-Release** 测试版本，欢迎体验并提 Issue / 反馈建议！
+> ⚠️ 当前为 `v0.1.0-beta.1` **Pre-Release** 公测版本，欢迎安装体验并提 Issue / 反馈建议！
+
+---
+
+## 界面预览
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./docs/xhs/01-cover.jpg" alt="Agy Powerpanel 封面总览" />
+      <br />
+      <strong>🚀 AI 干活不再黑盒 · 4 态 AI 实况剧场</strong>
+    </td>
+    <td align="center" width="50%">
+      <img src="./docs/xhs/02-modes.jpg" alt="4 大模式自动切换" />
+      <br />
+      <strong>🎛️ 4 大模式 · 0 Token 无感自动切换</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./docs/xhs/03-swarm.png" alt="Swarm Rebuild 多人光标重建画布" />
+      <br />
+      <strong>✦ Swarm Rebuild · 多人光标拼装 + 点选纠偏</strong>
+    </td>
+    <td align="center" width="50%">
+      <img src="./docs/xhs/04-themes.png" alt="独立设置中心与 5 色昼夜主题" />
+      <br />
+      <strong>⚙ 独立设置中心 · 白天 / 夜晚 × 5 套配色</strong>
+    </td>
+  </tr>
+</table>
 
 ---
 
